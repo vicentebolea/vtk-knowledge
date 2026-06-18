@@ -37,7 +37,7 @@ Issues = "https://github.com/patrickoleary/vtk-knowledge/issues"
 [project.optional-dependencies]
 build = [
     "vtk>=9.0.0",
-    "litellm>=1.0.0",
+    "litellm>=1.84.0",
     "python-dotenv>=1.0.0",
 ]
 dev = [
